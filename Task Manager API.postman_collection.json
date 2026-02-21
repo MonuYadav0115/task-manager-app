@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "74bc171c-d978-47db-82fd-68493d6c17ea",
+    "name": "Task Manager API",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52334037",
+    "_collection_link": "https://go.postman.co/collection/52334037-74bc171c-d978-47db-82fd-68493d6c17ea?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTg0ODRlY2RhNDZiYTg3YTNiYmZmYSIsImlhdCI6MTc3MTY5Mjk5OSwiZXhwIjoxNzcxNzc5Mzk5fQ.vtKj8X12LDt--cFBixZN79mV-0h4STvPaYnDLuUUJ5k",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Learn React\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/TASK_ID",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "tasks",
+            "TASK_ID"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
